@@ -17,7 +17,7 @@ qt_add_qml_module(appGenerateRGB
     URI GenerateRGB
     QML_FILES
     Main.qml
-    SOURCES Styles.cpp
+    SOURCES StyleHeaders.hpp
 )
 
 # Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
